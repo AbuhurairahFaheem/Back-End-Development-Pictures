@@ -1,0 +1,10 @@
+============================= test session starts =============================
+platform win32 -- Python 3.14.7, pytest-9.2.0, pluggy-1.7.0 -- C:\Users\PC\Documents\Back-End-Development-Pictures\.venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Users\PC\Documents\Back-End-Development-Pictures
+collecting ... collected 2 items
+
+tests/test_pictures.py::test_health PASSED                               [ 50%]
+tests/test_pictures.py::test_count PASSED                                [100%]
+
+============================== 2 passed in 0.25s ==============================
